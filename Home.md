@@ -1,4 +1,4 @@
-# Goog Coding Practices
+# Good Coding Practices
 
 ## By Alan Cai, Ziang Chu, Rachel Kim, and Eugene Luo
 
