@@ -1,3 +1,5 @@
+# Procedures
+
 In many programming courses, you will often find that more time is spent finding and fixing bugs in your code than writing the code itself. In fact, programming’s incredibly precise syntax ensures that even experienced programmers will inadvertently overlook one edge case or forget a step, leading to bugs. As a result, debugging effectively is an essential skill in both the classroom and the workforce.
 
 When trying to debug, here are some general guidelines that can be applied regardless of coding language or situation:
@@ -21,7 +23,8 @@ Maybe your loop iterated one too many or one too few times. Maybe your math was 
 
 Repeat steps 2 through 5 until your code has been sufficiently covered.
 
-
+# Example
+
 Here is an example below:
 
 ```Python
