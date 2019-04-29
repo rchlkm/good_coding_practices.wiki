@@ -9,7 +9,7 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 
 I. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)
 
-II. [Style] (https://github.com/rchlkm/good_coding_practices/wiki/Style)
+II. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 
 III. Debugging
 
