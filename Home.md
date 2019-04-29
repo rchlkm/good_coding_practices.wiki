@@ -3,8 +3,12 @@
 
 
 
-Table of Contents
-Documentation
-Style
-Debugging
-Version Control
+*Table of Contents*
+
+I. Documentation
+
+II. Style
+
+III. Debugging
+
+IV. Version Control
