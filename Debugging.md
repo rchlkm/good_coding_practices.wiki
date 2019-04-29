@@ -14,7 +14,7 @@ When trying to debug, here are some general guidelines that can be applied regar
 
 **5. Try the program again with the cases you know work as well as the case you tested for.**
 
-Repeat steps 2 through 5 until your code has been sufficiently covered.
+Repeat steps 2 through 5 until your code passes all of your test cases.
 
 # Example
 
