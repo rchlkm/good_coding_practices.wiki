@@ -22,6 +22,6 @@ II. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 * [Other general style guidelines](https://github.com/rchlkm/good_coding_practices/wiki/Style#other-general-style-guidelines)
 
 
-III. Debugging
+III. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)
 
 IV. Version Control
