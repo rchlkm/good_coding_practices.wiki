@@ -11,15 +11,15 @@ I. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Document
 
 II. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 
-..A. Consistent Indentation / Whitespace
+* Consistent Indentation / Whitespace
 
-..B. Code Modularity
+* Code Modularity
 
-..C. Error checking system calls / exceptions
+* Error checking system calls / exceptions
 
-..D. Memory management and file handling
+* Memory management and file handling
 
-..E. Other general style guidelines
+* Other general style guidelines
 
 
 III. Debugging
