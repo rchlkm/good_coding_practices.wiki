@@ -64,9 +64,9 @@ You should strive to make your code as modular as possible. Code modularity redu
 2. Look through code at every function
 3. Convince yourself of the function’s purpose
 4. If the function is too complicated to explain or performs too many tasks, split up the function into several other functions and document
-5. **NOTE**: do not excessively split up the code. Do what is practical and seems reasonable to you. A good idea is to speak with your peers or more experienced coders on whether certain functions should be split up or redesigned.
-6. Now that the functions are simplified and concise, make sure that they do not perform the same task or have nearly identical code. If they do, consolidate these functions and function calls to as few as possible.
-7. Ensure that code works as expected with those changes
+**NOTE**: do not excessively split up the code. Do what is practical and seems reasonable to you. A good idea is to speak with your peers or more experienced coders on whether certain functions should be split up or redesigned.
+5. Now that the functions are simplified and concise, make sure that they do not perform the same task or have nearly identical code. If they do, consolidate these functions and function calls to as few as possible.
+6. Ensure that code works as expected with those changes
 
 ## Error checking system calls / exceptions
 When writing code, it’s important to also consider the failure to certain components of your code. System calls can fail in many different way. Error checking to these components will improve the robustness of your code and ease debugging when something actually goes wrong.
