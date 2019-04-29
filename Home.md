@@ -9,6 +9,15 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 
 I. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)
 
+* [Background Information](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#background-information)
+
+* [Proposed Solution](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#proposed-solution)
+
+* [Timeline & Milestones](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#timeline--milestones)
+
+* [Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#comments)
+
+
 II. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 
 * [Consistent Indentation / Whitespace](https://github.com/rchlkm/good_coding_practices/wiki/Style#consistent-indentationwhitespace)
