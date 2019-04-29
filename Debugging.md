@@ -4,22 +4,22 @@ In many programming courses, you will often find that more time is spent finding
 
 When trying to debug, here are some general guidelines that can be applied regardless of coding language or situation:
 
-1. Understand exactly what you want your code to do. 
+# Understand exactly what you want your code to do. 
 
 It’s difficult to assign a program as “correct” if you are not totally sure of what correct means in the first place. As a result, make sure you have heuristics in mind. What kinds of input do you want your program to be able to take in? What kind of behavior should your program exhibit?
 2. Find one case that breaks. 
 
 With correct behavior in mind, identify a single input or set of inputs that demonstrates incorrect behavior.
 
-3. Begin keeping track of the variables used within a function. 
+# Begin keeping track of the variables used within a function. 
 
 Either by printing, writing down the values, or making use of a debugger, try to identify at what point your variables stop reflecting the object of your code.
 
-4. With the bug isolated, think about what should be changed. 
+# With the bug isolated, think about what should be changed. 
 
 Maybe your loop iterated one too many or one too few times. Maybe your math was off. In any case, if you have found a line that breaks your understanding of the code, revise to make sure it works.
 
-5. Try the program again with the cases you know work as well as the case you tested for.
+# Try the program again with the cases you know work as well as the case you tested for.
 
 Repeat steps 2 through 5 until your code has been sufficiently covered.
 
