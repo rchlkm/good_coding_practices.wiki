@@ -101,13 +101,17 @@ void merge(int arr[], int l, int m, int r)
     int L[n1], R[n2];
   
     /* Copy data to temp arrays L[] and R[] */
-    for (i = 0; i < n1; i++) {...} 
+    for (i = 0; i < n1; i++) {
+        /* Work here. */
+    } 
   
     /* Merge the temp arrays back into arr[l..r]*/
-    i = 0; // Initial index of first subarray
-    j = 0; // Initial index of second subarray
-    k = l; // Initial index of merged subarray
-    while (i < n1 && j < n2) {...}
+    int i = 0; // Initial index of first subarray
+    int j = 0; // Initial index of second subarray
+    int k = l; // Initial index of merged subarray
+    while (i < n1 && j < n2) {
+        /* Work here. */
+    } 
 ```
 
 Finally, read through your code by yourself or other people and find out if there still exist some blocks of code that are confusing. Add additional comments to prevent these confusing code blocks.
