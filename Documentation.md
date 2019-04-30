@@ -188,9 +188,9 @@ Traceback (most recent call last):
 ## Common Comments
 All the comments beyond the file header comments that are left for readers are common comments. These comments should serve for all kinds of readers, including beginners, code reviewers, or potential code contributors. In most conditions, they describe the code and the algorithm you use. You should follow these steps to write well-organized and expressive comments:
 
-1.Divide your code into several major parts and write comments at the beginning of each part of your code to outline your code’s operating process. 
+1. Divide your code into several major parts and write comments at the beginning of each part of your code to outline your code’s operating process. 
 
-1.For the core part of your code, add comments to describe important variables and some details of algorithms you use. Here is an example below:
+1. For the core part of your code, add comments to describe important variables and some details of algorithms you use. Here is an example below:
 
 ```C
 void merge(int arr[], int l, int m, int r)
@@ -213,4 +213,4 @@ void merge(int arr[], int l, int m, int r)
     } 
 ```
 
-1.Finally, read through your code by yourself or other people and find out if there still exist some blocks of code that are confusing. Add additional comments to prevent these confusing code blocks.
+3. Finally, read through your code by yourself or other people and find out if there still exist some blocks of code that are confusing. Add additional comments to prevent these confusing code blocks.
