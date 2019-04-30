@@ -116,29 +116,30 @@ Comments during development usually consist of two different kinds:
 You should follow the steps below to make sure that each of these two kinds of comment work nicely.
 
 ## Planning and Reviewing
-1. Before you start to write logically complex code or when you get stuck, think about the logic behind the code rather than the code itself, organize your idea and write down it on a blank paper. 
+1. Before you start to write logically complex code or when you get stuck, think about the logic behind the code rather than the code itself, organize your idea and write down it in your file. 
+```python
+# listMax: find the largest element in a list of integers.
+def listMax(l):
+    # Define a variable to store the current largest elements in the already visited part of the list.
+    # Loop through the list and update the variable accordingly. 
+    # return the variable
+    return -1
+```
+2. Make your language more concise by deleting some easy to implement part in your text; at the same time, implement some easy part of your code.
 ```python
 # listMax: find the largest element in a list of integers.
 def listMax(l):
     # Define a variable to store the current largest elements in the already visited part of the list.
     curMax = l[0]
     # Loop through the list and update the variable accordingly. 
-    
-    # return the variable
-    return curMax
-```
-2. Make your language more concise by deleting some easy to implement part in your text.
-```python
-# listMax: find the largest element in a list of integers.
-def listMax(l):
-    curMax = l[0]
-    # Loop through the list and update the variable accordingly. 
+
     return curMax
 ```
 3. Replace some part of your text by pseudocode if applicable.
 ```python
 # listMax: find the largest element in a list of integers.
 def listMax(l):
+    # Define a variable to store the current largest elements in the already visited part of the list.
     curMax = l[0]
     # Loop through the list and update the variable accordingly.
     """
@@ -152,14 +153,12 @@ def listMax(l):
 def listMax(l):
     curMax = l[0]
     # TODO: implement max function
-    """
-    for num in l: curMax = max(num, curMax)
-    """
+    # for num in l: curMax = max(num, curMax)
     return curMax
 ```
 
 ## Debugging
-1. During your debugging process, it is important to write comments to record some important information or simply comment out a code snippet so that it will not be executed in the final program. Normally you should follow these steps:
+During your debugging process, it is important to write comments to record some important information or simply comment out a code snippet so that it will not be executed in the final program. Normally you should follow these steps:
 1. Execute your program and find out the part that seems to be the most tricky and the most likely to be buggy; comment out this part and execute your program again.
 1. Resolve bugs in the rest part of your code, then start put more lines of code into your executable part. Recursively reduce the “commend out” part of code.
 1. If the bug cannot be resolved, write down your debugging process or relevent ideas for future reference.
