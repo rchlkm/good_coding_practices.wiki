@@ -32,8 +32,9 @@ In the design document, you have to provide thoughts about how to implement your
 1. Write a clear description for each part of your project; also, be sure to include some general ideas on how to implement these parts in the description. 
 1. Following the description, discuss the relationship between this part and other parts and identify available outside models or frameworks that may be useful during the implementation.
 1. After finishing the text, draw a graph simply showing each component in your project. Then, gradually improve your graph by defining their relationships and adding sub-components. Below shows how to improve a simple graph:
+Simple Graph:
 ![simple graph](https://github.com/rchlkm/good_coding_practices/blob/master/documentation/images/raw_coding_best_practice.png)
-
+After Improvement:
 ![improved graph]
 (https://github.com/rchlkm/good_coding_practices/blob/master/documentation/images/coding_best_practice.png) 
 1. In addition to the main graph, draw graphs that specify the interactions between two or more components and interactions between components and users. These graphs define the way your program operates. 
