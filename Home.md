@@ -2,7 +2,7 @@
 
 ### By Alan Cai, Ziang Chu, Rachel Kim, and Eugene Luo
 
-This is the Wiki page for good coding practices, a document meant to provide guidance and instructions for students taking their first programming course at Carnegie Mellon University, be it 15-112, 15-122, or 15-213.
+This is the Wiki page for good coding practices, a document meant to provide guidance and instructions for students taking their first programming course at Carnegie Mellon University with an emphasis on 15-112, 15-122, and 15-213.
 
 
 ## Table of Contents
