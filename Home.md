@@ -7,7 +7,15 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 
 ## Table of Contents
 
-I. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)
+I. [Terminal Basics](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics)
+
+* [Introduction](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics#introduction)
+
+* [Definitions](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics#definitions)
+
+* [Tutorial](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics#tutorial)
+
+II. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)
 
 * [Background Information](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#background-information)
 
@@ -18,7 +26,7 @@ I. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Document
 * [Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#comments)
 
 
-II. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
+III. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 
 * [Consistent Indentation / Whitespace](https://github.com/rchlkm/good_coding_practices/wiki/Style#consistent-indentationwhitespace)
 
@@ -31,6 +39,6 @@ II. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 * [Other general style guidelines](https://github.com/rchlkm/good_coding_practices/wiki/Style#other-general-style-guidelines)
 
 
-III. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)
+IV. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)
 
-IV. Version Control
+V. Version Control
