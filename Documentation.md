@@ -68,7 +68,7 @@ You do not need to write algorithm description in all situations. Algorithm desc
 
 Here is an example of file-header comment from [https://github.com/tensorflow/hub/blob/master/examples/image_retraining/retrain.py](https://github.com/tensorflow/hub/blob/master/examples/image_retraining/retrain.py):
 ```python
-# Metadata & Resource Inclusion:
+"Metadata & Resource Inclusion"
 # =================================================================
 # Copyright 2015 The TensorFlow Authors. All Rights Reserved.
 #
@@ -82,13 +82,13 @@ Here is an example of file-header comment from [https://github.com/tensorflow/hu
 # distributed under the License is distributed on an "AS IS" BASIS,
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND......
 
-# Code & Algorithm Description
+"Code & Algorithm Description"
 # =================================================================
-"""Simple transfer learning with image modules from TensorFlow Hub.
-This example shows how to train an image classifier based on any
-TensorFlow Hub module that computes image feature vectors. By default,
-......
-"""
+# Simple transfer learning with image modules from TensorFlow Hub.
+# This example shows how to train an image classifier based on any
+# TensorFlow Hub module that computes image feature vectors. By default,
+#......
+
 ```
 
 
