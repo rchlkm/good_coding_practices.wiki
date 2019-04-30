@@ -181,8 +181,8 @@ Traceback (most recent call last):
   IndexError: list index out of range
 """
 ```
-2. Resolve bugs in the rest part of your code, then start put more lines of code into your executable part. Recursively reduce the “commend out” part of code.
-1. If the bug cannot be resolved, write down your debugging process or relevent ideas for future reference.
+2. Resolve bugs in the rest part of your code, then start put more lines of code into your executable part. Recursively reduce the “commend out” part of code. For the above example, we can locate that problem is the index "i+1" and we can solve it accordingly.
+1. If the bug cannot be resolved, write down your debugging process or relevant ideas for future reference.
 
 
 ## Common Comments
