@@ -47,11 +47,7 @@ In the design document, you have to provide thoughts about how to implement your
 
 6. Finally, use tables to add details about your implementation. (e.g. variable names, api formats .etc)
 
-| Column 1       | Column 2     | Column 3     |
-| :------------- | :----------: | -----------: |
-|  Cell Contents | More Stuff   | And Again    |
-| You Can Also   | Put Pipes In | Like this \| |
-
+e.g.
 
 | variable_name    | type          | description                                           |
 | :--------------: | :-------------: | :-----------------------------------------------------: |
