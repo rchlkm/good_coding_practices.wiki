@@ -66,6 +66,37 @@ You should describe your code briefly at the beginning in your file so that read
 #### Algorithm Description
 You do not need to write algorithm description in all situations. Algorithm description need to be included only if your code’s purpose is to show one or a few algorithms. It is important to let the readers know some reasoning process behind your code.
 
+Here is an example of file-header comment:
+```python
+# Copyright 2015 The TensorFlow Authors. All Rights Reserved.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+# ==============================================================================
+# NOTICE: This work was derived from tensorflow/examples/image_retraining
+# and modified to use TensorFlow Hub modules.
+
+# pylint: disable=line-too-long
+r"""Simple transfer learning with image modules from TensorFlow Hub.
+This example shows how to train an image classifier based on any
+TensorFlow Hub module that computes image feature vectors. By default,
+it uses the feature vectors computed by Inception V3 trained on ImageNet.
+For more options, search https://tfhub.dev for image feature vector modules.
+The top layer receives as input a 2048-dimensional vector (assuming
+Inception V3) for each image. We train a softmax layer on top of this
+representation. If the softmax layer contains N labels, this corresponds
+to learning N + 2048*N model parameters for the biases and weights.
+"""
+```
 
 
 # Temporary comments
