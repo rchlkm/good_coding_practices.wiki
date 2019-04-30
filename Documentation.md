@@ -38,12 +38,11 @@ In the design document, you have to provide thoughts about how to implement your
 
 # Timeline & Milestones
 It is also quite important for you to make an overall timeline in the design document to help you track the development of your project. Try to set up milestones for the team or yourself to make sure that you are in a right direction. It is important to consider the following:
-1. How long will it take for each stage of your development?
-1. How do you want to split your developing process into different stages? Simply divided it by part or you want to simultaneously work on each component with your team.
-1. Is there any restrictions or dependency issues in your project that may prolong the developing period?
-1. What is the most efficient and reasonable order of these stages?
-1. How do you want to deal with the most tricky part? Would you like to put them all together in one stage or spread them evenly into each stage?
-1. Are there any restrictions or dependency issues in your project that may prevent you from working on one part before finishing another part?
+* How long will it take for each stage of your development?
+* How do you want to split your developing process into different stages? Simply divided it by part or you want to simultaneously work on each component with your team.
+* Is there any restrictions or dependency issues in your project that may prolong the developing period?
+* What is the most efficient and reasonable order of these stages? What is the priority of each of the task?
+Below is an sample Timeline & Milestone table:
 
 # Comments
 People usually write comments in their code to make it more formal and readable. Typically, you should write file-header comments to give an overall description of the code. This kind of comment helps reader understand the general purpose of the code and some of its development background. 
