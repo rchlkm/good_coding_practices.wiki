@@ -153,7 +153,9 @@ def listMax(l):
 def listMax(l):
     curMax = l[0]
     # TODO: implement max function
-    # for num in l: curMax = max(num, curMax)
+    """
+    for num in l: curMax = max(num, curMax)
+    """
     return curMax
 ```
 
