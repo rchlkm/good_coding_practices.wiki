@@ -6,7 +6,7 @@ This guide will help you understand why you should use version control and how t
 ***
 
 ## Installing Git
-To install Git, you will want to be familiar with using a terminal interface. Check out our guide on [Terminal Basics](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics). 
+To install and use Git, you will want to be familiar with using a terminal interface. Check out our guide on [Terminal Basics](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics). 
 
 If you already have Git installed, you should probably still check if you have the latest version.
  
@@ -22,10 +22,10 @@ For more information, refer to the [Git website](https://git-scm.com/download/ma
  
 ### Installing on Linux
  
-**Using dnf**(for Fedora or other RPM-based distribution users, such as RHEL or CentOS)
+**Using dnf** (for Fedora or other RPM-based distribution users, such as RHEL or CentOS)
 `$ sudo dnf install git-all`
  
-**Using apt**(for Debian-based distribution, such as Ubuntu)
+**Using apt** (for Debian-based distribution, such as Ubuntu)
 `$ sudo apt install git-all`
 For more options, refer to the [Git website](https://git-scm.com/download/linux).
 
@@ -41,12 +41,16 @@ For more options, refer to the [Git website](https://git-scm.com/download/linux)
 ***
 
 ## An Exercise with Git
-The best way to get familiar with how Git works is playing around with it! Here is a tutorial designed for new users to interact with essential Git features. 
+The best way to get familiar with how Git works is playing around with it! Here is a tutorial designed for new users to interact with the following essential Git features:
+
+I. Making your first commit
+II. Diffing and Removing Files
+III. Branching and Merging
 
 ### I. Making your first commit
 1. Start by opening Terminal and creating a directory called 'git_exercise'. Switch into that directory and create a new git repository by typing:  `git init`
 
-To save files to a Git repo (shorthand for repository), we need to understand that Git works in a two-step process. First, we send files from our working directory to a staging level. Once we have a collection of related files in staging we want to save to the repo, we 'commit' those files along with a useful message explaining what was committed. Later if we ever want a file or set of files back from the repository, we can do so using the 'checkout' process. The diagram below summarizes this process:
+_Note_ - To save files to a Git repo (shorthand for repository), we need to understand that Git works in a two-step process. First, we send files from our working directory to a staging level. Once we have a collection of related files in staging we want to save to the repo, we `commit` those files along with a useful message explaining what was committed. Later if we ever want a file or set of files back from the repository, we can do so using the 'checkout' process. The diagram below summarizes this process:
 ![The working tree of Git](http://www.tigraine.at/wp-content/uploads/2010/09/image6.png)
 
 2. Within your working directory, create an empty file called textfile.txt: `touch textfile.txt`
@@ -55,15 +59,15 @@ To save files to a Git repo (shorthand for repository), we need to understand th
 
 4. Add the file to the staging area: `git add textfile.txt`
 
-**Tip** - Hit thee tab key to autocomplete filenames and directories.
+_Tip_ - Hit thee tab key to autocomplete filenames and directories.
 
-**Tip 2** - `git add .` will stage all new files and changes
+_Tip 2_ - `git add .` will stage all new files and changes
 
 5. Type `git status` again and verify that the file is ready to commit.
 
 6. Commit the files in staging to the repository: `git commit –m "adding textfile to project"`
 
-**Tip** - add descriptive commit messages using the –m flag! This will help you or your teammates what was accomplished in this particular commit.
+_Tip_ - add descriptive commit messages using the –m flag! This will help you or your teammates what was accomplished in this particular commit.
 
 7. Confirm the change by running `git status`. Double check the change by running `git log` to see the list of commits.
 
@@ -79,7 +83,7 @@ Now that we know how to set up a basic Git repository and add files to it, we ne
 
 2. Uh-oh. We didn't actually want to remove the file. Get the file back by using `checkout`. This will allow us to revert back to previous commit: `git checkout HEAD textfile.txt`
 
-*Note** - `HEAD` refers to the most recent commit. You can use the SHA value of any previous commit if you want to go to an older commit.
+_Note_ - `HEAD` refers to the most recent commit. You can use the SHA value of any previous commit if you want to go to an older commit.
 
 3. Open `textfile.txt` and add some text to it. Stage and commit the changes/
 
@@ -89,9 +93,9 @@ Now that we know how to set up a basic Git repository and add files to it, we ne
 ### III. Branching and Merging
 Branches are one of Git's most powerful features that helps you organize simultaneous development. Create new branches when you are experimenting with new ideas, working on various features, and debugging. Let's walkthrough a practice of using Git branches!
 
-1. Lit all our current branches using: `git branch`
+1. List all our current branches using: `git branch`
 
-**Note** - You should only see the `master` branch since we have not yet created any. The current (and only) branch is making with a `*`.
+_Note_ - You should only see the `master` branch since we have not yet created any. The current (and only) branch is making with a `*`.
 
 2. Create a new branch called "test": `git branch test`
 
@@ -99,7 +103,7 @@ Branches are one of Git's most powerful features that helps you organize simulta
 
 4. Switch to the `test` branch: `git checkout test`
 
-**Tip** - Use `checkout -b test` to create a new branch and immediately switch into it.
+_Tip_ - Use `checkout -b test` to create a new branch and immediately switch into it.
 
 5. Add a new file called `textfile2.txt` and add the file to the repository.
 
