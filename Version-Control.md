@@ -29,6 +29,8 @@ For more information, refer to the [Git website](https://git-scm.com/download/ma
 `$ sudo apt install git-all`
 For more options, refer to the [Git website](https://git-scm.com/download/linux).
 
+***
+
 ## Configuring Git
 1.    Here is a nice [cheat sheet](http://cheat.errtheblog.com/s/git) for additional help.
 2.    Setup your git installation with your author information. That way, when you make a commit, you are "signing" it so other developers know who made the commit.
@@ -48,23 +50,36 @@ The best way to get familiar with how Git works is playing around with it! Here 
 To save files to a Git repo (shorthand for repository), we need to understand that Git works in a two-step process. First, we send files from our working directory to a staging level. Once we have a collection of related files in staging we want to save to the repo, we 'commit' those files along with a useful message explaining what was committed. Later if we ever want a file or set of files back from the repository, we can do so using the 'checkout' process. The diagram below summarizes this process:
 ![The working tree of Git](http://www.tigraine.at/wp-content/uploads/2010/09/image6.png)
 
-Within your working directory, create an empty file called textfile.txt: 
+2. Within your working directory, create an empty file called textfile.txt: 
+
 `touch textfile.txt`
 
-Now check that the file is untracked and needs sent to staging: 
+
+3. Now check that the file is untracked and needs sent to staging: 
+
 `git status`
 
-Add the file to the staging area: 
+
+4. Add the file to the staging area: 
+
 `git add textfile.txt`
+
 **Tip** - Hit thee tab key to autocomplete filenames and directories.
+
 **Tip 2** - `git add .` will stage all new files and changes
 
-Type git status again and verify that the file is ready to commit.
-Commit the files in staging to the repository:    
+
+5. Type `git status` again and verify that the file is ready to commit.
+
+
+6. Commit the files in staging to the repository:    
+
 `git commit –m "adding textfile to project"`
+
 **Tip** - add descriptive commit messages using the –m flag! This will help you or your teammates what was accomplished in this particular commit.
 
-Confirm the change by running git status. Double check the change by running `git log` to see the list of commits.
+
+7. Confirm the change by running `git status`. Double check the change by running `git log` to see the list of commits.
 
 Compare your results with the following screenshot of a terminal:
 [image]
