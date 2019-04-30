@@ -46,6 +46,13 @@ In the design document, you have to provide thoughts about how to implement your
 ![interaction](https://github.com/rchlkm/good_coding_practices/blob/master/documentation/images/Interaction%20Move.png) .
 
 6. Finally, use tables to add details about your implementation. (e.g. variable names, api formats .etc)
+
+| Column 1       | Column 2     | Column 3     |
+| :------------- | :----------: | -----------: |
+|  Cell Contents | More Stuff   | And Again    |
+| You Can Also   | Put Pipes In | Like this \| |
+
+
 | variable_name   | type          | description                                           |
 |: --------------:|:-------------:|:-----------------------------------------------------:|
 | player1/player2 | struct Player | Store the player information and their current state. |
