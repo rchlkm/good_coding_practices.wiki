@@ -41,4 +41,8 @@ III. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 
 IV. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)
 
-V. Version Control
+V. [Version Control](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control)
+
+* [Installing Git](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#installing-git)
+
+* [An Exercise Git](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#an-exercise-with-git)
