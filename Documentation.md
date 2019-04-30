@@ -40,8 +40,8 @@ In the design document, you have to provide thoughts about how to implement your
 
  
 1. In addition to the main graph, draw graphs that specify the interactions between two or more components and interactions between components and users. These graphs define the way your program operates. 
-![simple graph]
-(https://github.com/rchlkm/good_coding_practices/blob/master/documentation/images/coding_best_practice.png) .
+
+![simple graph](https://github.com/rchlkm/good_coding_practices/blob/master/documentation/images/raw_coding_best_practice.png) .
 1. Finally, use tables to add details about your implementation. (e.g. variable names, api formats .etc)
 
 
