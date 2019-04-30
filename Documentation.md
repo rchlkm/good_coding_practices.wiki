@@ -47,7 +47,7 @@ In the design document, you have to provide thoughts about how to implement your
 
 6. Finally, use tables to add details about your implementation. (e.g. variable names, api formats .etc)
 | variable_name   | type          | description                                           |
-|-----------------|---------------|-------------------------------------------------------|
+|: --------------:|:-------------:|:-----------------------------------------------------:|
 | player1/player2 | struct Player | Store the player information and their current state. |
 | board           | array         | Represent the current state of the board              |
 | ...             | ...           | ...                                                   |
