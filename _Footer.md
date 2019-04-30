@@ -1,0 +1,1 @@
+Jump to: [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)
