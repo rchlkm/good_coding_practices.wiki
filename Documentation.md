@@ -162,22 +162,26 @@ def listMax(l):
 ## Debugging
 During your debugging process, it is important to write comments to record some important information or simply comment out a code snippet so that it will not be executed in the final program. Normally you should follow these steps:
 1. Execute your program and find out the part that seems to be the most tricky and the most likely to be buggy; comment out this part and execute your program again.
-**Here is a buggy python code that aims to find the largest element in a list:**
+**Here is a buggy python code that aims to find the largest element in a list, with the help of debugging information, we choose to comment out the seemingly buggy line:**
 ```python
 def listMax(l):
-	for i in range(len(l)):
-		if l[i]>=l[i+1]:
-			l[i+1] = l[i]
-	return l[-1]
+    for i in range(len(l)):
+         # if l[i]>=l[i+1]:
+        l[i+1] = l[i]
+    return l[-1]
 
 listMax([1,2,3])
-=========================================
+======================================================
+"""
 Traceback (most recent call last):
-  File "listMax.py", line 7, in <module> print(listMax([1,2,3]))
-  File "listMax.py", line 3, in listMax if l[i]>=l[i+1]:
+  File "listMax.py", line 7, in <module> 
+      listMax([1,2,3])
+  File "listMax.py", line 3, in listMax 
+      if l[i]>=l[i+1]:
   IndexError: list index out of range
+"""
 ```
-1. Resolve bugs in the rest part of your code, then start put more lines of code into your executable part. Recursively reduce the “commend out” part of code.
+2. Resolve bugs in the rest part of your code, then start put more lines of code into your executable part. Recursively reduce the “commend out” part of code.
 1. If the bug cannot be resolved, write down your debugging process or relevent ideas for future reference.
 
 
