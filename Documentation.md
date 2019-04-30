@@ -54,19 +54,20 @@ Moreover, after you finish your code, you should delete these temporary comments
 # File Header Comments 
 File Header Comments usually consist the following parts:
 
-#### Metadata
+### Metadata
 Metadata includes names of creators and editors of the code, the documentation about how to use the program and name of the software license for this program file. Etc. The information helps the potential code contributor to improve current version of the code. 
 
-#### Resource Inclusion
+### Resource Inclusion
 You should tell readers codes or models you are applying in your code to avoid any copyright issues. 
 
-#### Code Description
+### Code Description
 You should describe your code briefly at the beginning in your file so that readers will get an overall understanding on your code. This part is often necessary for files that are released in public.
 
-#### Algorithm Description
+### Algorithm Description
 You do not need to write algorithm description in all situations. Algorithm description need to be included only if your code’s purpose is to show one or a few algorithms. It is important to let the readers know some reasoning process behind your code.
 
-Here is an example of file-header comment from [https://github.com/tensorflow/hub/blob/master/examples/image_retraining/retrain.py](https://github.com/tensorflow/hub/blob/master/examples/image_retraining/retrain.py):
+===================================================================
+**Here is an example of file-header comment from [https://github.com/tensorflow/hub/blob/master/examples/image_retraining/retrain.py](https://github.com/tensorflow/hub/blob/master/examples/image_retraining/retrain.py)**:
 ```python
 "Metadata & Resource Inclusion"
 # =================================================================
