@@ -8,19 +8,19 @@ This section provides detailed instructions on how to write these three parts ex
 
 After deciding the thesis and goal of the project, the first thing you have to do before starting to write the design document is to do a thorough research on the background information related to the thesis. It is important to consider of the following: 
 
-1. What is the significance of your project?
-1. What is the purpose of this project? Are you finishing the homework or providing a solution to a real world problem?
-1. How does your project attain the purpose successfully? 
-1. Does your project bring extra benefits?
-1. How can this project possibly contributes to the community?
-1. What makes your project special? 
-1. Does there exist any former works for reference?
-1. What can you learn from others’ papers or code?
-1. How can your project reform and elevate former people’s work?
-1. Are there any potential problems? If the answer is yes, how do you prevent them?
-1. Do you have any technical concerns ? (e.g.no available framework for you to work on) Or do you have any real-world concerns? (e.g. insufficient funds)
-1. What is the severity of these problems?  
-1. What is the difficulties to prevent or solve these problems?
+* What is the significance of your project?
+  - What is the purpose of this project? Are you finishing the homework or providing a solution to a real world problem?
+  - How does your project attain the purpose successfully? 
+  - Does your project bring extra benefits?
+* How can this project possibly contributes to the community?
+  - What makes your project special? 
+  - Does there exist any former works for reference?
+* What can you learn from others’ papers or code?
+  - How can your project reform and elevate former people’s work?
+* Are there any potential problems? If the answer is yes, how do you prevent them?
+  - Do you have any technical concerns ? (e.g.no available framework for you to work on) Or do you have any real-world concerns? (e.g. insufficient funds)
+  - What is the severity of these problems?  
+  - What is the difficulties to prevent or solve these problems?
 
 Then, put all the above information together and organize them in the order above.
 
