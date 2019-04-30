@@ -53,11 +53,11 @@ In the design document, you have to provide thoughts about how to implement your
 | You Can Also   | Put Pipes In | Like this \| |
 
 
-| variable_name   | type          | description                                           |
-|: --------------:|:-------------:|:-----------------------------------------------------:|
-| player1/player2 | struct Player | Store the player information and their current state. |
-| board           | array         | Represent the current state of the board              |
-| ...             | ...           | ...                                                   |
+| variable_name    | type          | description                                           |
+| :--------------: | :-------------: | :-----------------------------------------------------: |
+| player1/player2  | struct Player | Store the player information and their current state. |
+| board            | array         | Represent the current state of the board              |
+| ...              | ...           | ...                                                   |
 
 
 # Timeline & Milestones
