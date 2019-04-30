@@ -43,43 +43,102 @@ For more options, refer to the [Git website](https://git-scm.com/download/linux)
 ## An Exercise with Git
 The best way to get familiar with how Git works is playing around with it! Here is a tutorial designed for new users to interact with essential Git features. 
 
-### Making your first commit
-1. Start by opening Terminal and creating a directory called 'git_exercise'. Switch into that directory and create a new git repository by typing:  
-`git init`
+### I. Making your first commit
+1. Start by opening Terminal and creating a directory called 'git_exercise'. Switch into that directory and create a new git repository by typing:  `git init`
 
 To save files to a Git repo (shorthand for repository), we need to understand that Git works in a two-step process. First, we send files from our working directory to a staging level. Once we have a collection of related files in staging we want to save to the repo, we 'commit' those files along with a useful message explaining what was committed. Later if we ever want a file or set of files back from the repository, we can do so using the 'checkout' process. The diagram below summarizes this process:
 ![The working tree of Git](http://www.tigraine.at/wp-content/uploads/2010/09/image6.png)
 
-2. Within your working directory, create an empty file called textfile.txt: 
+2. Within your working directory, create an empty file called textfile.txt: `touch textfile.txt`
 
-`touch textfile.txt`
+3. Now check that the file is untracked and needs sent to staging: `git status`
 
-
-3. Now check that the file is untracked and needs sent to staging: 
-
-`git status`
-
-
-4. Add the file to the staging area: 
-
-`git add textfile.txt`
+4. Add the file to the staging area: `git add textfile.txt`
 
 **Tip** - Hit thee tab key to autocomplete filenames and directories.
 
 **Tip 2** - `git add .` will stage all new files and changes
 
-
 5. Type `git status` again and verify that the file is ready to commit.
 
-
-6. Commit the files in staging to the repository:    
-
-`git commit –m "adding textfile to project"`
+6. Commit the files in staging to the repository: `git commit –m "adding textfile to project"`
 
 **Tip** - add descriptive commit messages using the –m flag! This will help you or your teammates what was accomplished in this particular commit.
-
 
 7. Confirm the change by running `git status`. Double check the change by running `git log` to see the list of commits.
 
 Compare your results with the following screenshot of a terminal:
 [image]
+
+
+### II. Diffing and Removing Files
+
+Now that we know how to set up a basic Git repository and add files to it, we need to know how to remove files and how to compare versions of the same file.
+
+1. Remove the `texfile.txt` by typing: `git rm texfile.txt`. The file should be removed from your working directory.
+
+2. Uh-oh. We didn't actually want to remove the file. Get the file back by using `checkout`. This will allow us to revert back to previous commit: `git checkout HEAD textfile.txt`
+
+*Note** - `HEAD` refers to the most recent commit. You can use the SHA value of any previous commit if you want to go to an older commit.
+
+3. Open `textfile.txt` and add some text to it. Stage and commit the changes/
+
+4. Use `git diff` to see what has changed: `git diff`.
+
+
+### III. Branching and Merging
+Branches are one of Git's most powerful features that helps you organize simultaneous development. Create new branches when you are experimenting with new ideas, working on various features, and debugging. Let's walkthrough a practice of using Git branches!
+
+1. Lit all our current branches using: `git branch`
+
+**Note** - You should only see the `master` branch since we have not yet created any. The current (and only) branch is making with a `*`.
+
+2. Create a new branch called "test": `git branch test`
+
+3. Use `git branch` again to see that `test` has been created.
+
+4. Switch to the `test` branch: `git checkout test`
+
+**Tip** - Use `checkout -b test` to create a new branch and immediately switch into it.
+
+5. Add a new file called `textfile2.txt` and add the file to the repository.
+
+6. Return to the `master` branch: `git checkout master`. You'll notice that `textfile.txt` has disappeared from your working directory!
+
+7. Go back to the `test` branch. You'll notice that `textfile.txt` is back in your working directory.
+
+8. Now that you've made all the changes to `textfile.txt`, you're ready to merge your updates to the `master` branch. Checkout to `master` and `merge`: `git merge test`
+
+You should now see `textfile.txt` in your working directory because it has been added to the `master` branch.
+
+### Recap
+
+Through this Introductory Git Tutorial, you have learned how to use the following:
+
+* `git init`
+
+* `git status`
+
+* `git add .`
+
+* `git commit -m "descriptive message"`
+
+* `git rm`
+
+* `git branch`
+
+* `git checkout branch_name`
+
+There are obviously much more to Git, but this tutorial helped you learn the basics of Git. For additional help, refer to this [cheat sheet](http://cheat.errtheblog.com/s/git) or other online sites.
+
+***
+
+## Final Tips using Version Control
+
+* **Commit as often as possible.** But, make sure that each commit has a single purpose. This will make it easier for you to locate the changes of a particular feature or bug that needs to be fixed. For example, if you fixed two different bugs, you should make two unique commits. This will make it easier for you (and your teammates) to go back to the problematic commits in the future if necessary. 
+
+* **Write descriptive commit messages!** It really only takes a moment to write a meaningful message. The message should be targeted towards someone who is skimming through the version history to find a specific change. It should easy for a person to understand what changes were made in that commit. 
+
+* **Test before you commit.** Ensure that your code well tested and will not break other parts of the project. Having tested code can save a lot of time for your other teammates who may pull your code only to realize that you edits are breaking their edits. 
+
+* **Use branches.** Branches will help you avoid mixing up different lines of development.
