@@ -11,15 +11,11 @@ After deciding the thesis and goal of the project, the first thing you have to d
 * What is the significance of your project?
   - What is the purpose of this project? Are you finishing the homework or providing a solution to a real world problem?
   - How does your project attain the purpose successfully? 
-  - Does your project bring extra benefits?
-* How can this project possibly contributes to the community?
-  - What makes your project special? 
-  - Does there exist any former works for reference?
+
 * What can you learn from others’ papers or code?
   - How can your project reform and elevate former people’s work?
 * Are there any potential problems? If the answer is yes, how do you prevent them?
   - Do you have any technical concerns ? (e.g.no available framework for you to work on) Or do you have any real-world concerns? (e.g. insufficient funds)
-  - What is the severity of these problems?  
   - What is the difficulties to prevent or solve these problems?
 
 Then, put all the above information together and organize them in the order above.
@@ -47,7 +43,6 @@ In the design document, you have to provide thoughts about how to implement your
 
 6. Finally, use tables to add details about your implementation. (e.g. variable names, api formats .etc)
 
-e.g.
 
 | variable_name    | type          | description                                           |
 | :--------------: | :-------------: | :-----------------------------------------------------: |
