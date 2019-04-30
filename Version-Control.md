@@ -72,8 +72,8 @@ _Tip_ - add descriptive commit messages using the –m flag! This will help you 
 7. Confirm the change by running `git status`. Double check the change by running `git log` to see the list of commits.
 
 Compare your results with the following screenshot of a terminal:
-[image]
 
+![](https://github.com/rchlkm/good_coding_practices/blob/master/version_control/images/1init.png)
 
 ### II. Diffing and Removing Files
 
@@ -89,6 +89,7 @@ _Note_ - `HEAD` refers to the most recent commit. You can use the SHA value of a
 
 4. Use `git diff` to see what has changed: `git diff`.
 
+![](https://github.com/rchlkm/good_coding_practices/blob/master/version_control/images/2diff.png)
 
 ### III. Branching and Merging
 Branches are one of Git's most powerful features that helps you organize simultaneous development. Create new branches when you are experimenting with new ideas, working on various features, and debugging. Let's walkthrough a practice of using Git branches!
