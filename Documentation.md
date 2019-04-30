@@ -36,7 +36,7 @@ In the design document, you have to provide thoughts about how to implement your
 
 ![simple graph](https://github.com/rchlkm/good_coding_practices/blob/master/documentation/images/raw_coding_best_practice.png) . 
 
-<\br>
+-----------------------------------------------------------------
 
 ![improved graph](https://github.com/rchlkm/good_coding_practices/blob/master/documentation/images/coding_best_practice.png) .
 
