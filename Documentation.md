@@ -95,15 +95,15 @@ You do not need to write algorithm description in all situations. Algorithm desc
 
 # Temporary comments
 Comments during development usually consist of two different kinds: 
-1. Planning and reviewing comments.
-2. Comments for debugging. You should follow the steps below to make sure that each of these two kinds of comment work nicely.
+- Planning and reviewing comments.
+- Comments for debugging. You should follow the steps below to make sure that each of these two kinds of comment work nicely.
 
-# Planning and Reviewing
+## Planning and Reviewing
 1. Before you start to write logically complex code or when you get stuck, think about the logic behind the code rather than the code itself, organize your idea and write down it on a blank paper. 
 1. Make your language more concise by deleting some easy to implement part in your text.
 1. Replace some part of your text by pseudocode if applicable.
 1. Type the text as a comment in your code for future reference.
-1. Debugging
+## Debugging
 1. During your debugging process, it is important to write comments to record some important information or simply comment out a code snippet so that it will not be executed in the final program. Normally you should follow these steps:
 1. Execute your program and find out the part that seems to be the most tricky and the most likely to be buggy; comment out this part and execute your program again.
 1. Resolve bugs in the rest part of your code, then start put more lines of code into your executable part. Recursively reduce the “commend out” part of code.
