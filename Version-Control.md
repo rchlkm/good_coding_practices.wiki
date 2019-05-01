@@ -1,4 +1,4 @@
-# What is Version Control?
+## What is Version Control?
 Every developer should have a version control system in their development tool kit. Version control is a system that keeps track of changes to a set of files so that you can access a previous state at any time. Using version control is like having an insurance that will help you recover if you mess things up or lose files. 
  
 This guide will help you understand why you should use version control and how to set it up. While there are many types of version control systems, this guide will focus on setting up Git, one of the more popular tools.
