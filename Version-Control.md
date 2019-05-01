@@ -5,11 +5,11 @@ This guide will help you understand why you should use version control and how t
 
 ***
 
-## A bit about Git
+## A Bit about Git
 Git is one type of the many version control systems. When using Git, your files will most likely be in one of these three main states:  
 1. **Committed**​: data is safely stored in your local database
 2. **Modified**:​ your files have been updated, but you have yet to commit them to your database
-3. **Staged**:​ you have selected a modified file to be included into your next commit action
+3. **Staged**:​ you have selected a modified file to be included into yohttps://github.com/rchlkm/good_coding_practices/wiki/_newur next commit action
 
 A Git project has three main parts:
 1. **Git directory**:​ where Git stores the metadata and database of the project (committed files)
@@ -20,7 +20,7 @@ The following diagram illustrates the three parts of a Git project:
 
 ![The working tree of Git](http://www.tigraine.at/wp-content/uploads/2010/09/image6.png)
 
-This section will make more sense when you follow the tutorial .
+This section will make more sense when you follow the tutorial [below](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#an-exercise-with-git).
 
 ***
 
