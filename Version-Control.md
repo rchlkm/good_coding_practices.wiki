@@ -108,6 +108,8 @@ _Tip_ - Use `checkout -b test` to create a new branch and immediately switch int
 
 5. Add a new file called `textfile2.txt` and add the file to the repository.
 
+![](https://github.com/rchlkm/good_coding_practices/blob/master/version_control/images/3branch.png)
+
 6. Return to the `master` branch: `git checkout master`. You'll notice that `textfile.txt` has disappeared from your working directory!
 
 7. Go back to the `test` branch. You'll notice that `textfile.txt` is back in your working directory.
@@ -115,6 +117,8 @@ _Tip_ - Use `checkout -b test` to create a new branch and immediately switch int
 8. Now that you've made all the changes to `textfile.txt`, you're ready to merge your updates to the `master` branch. Checkout to `master` and `merge`: `git merge test`
 
 You should now see `textfile.txt` in your working directory because it has been added to the `master` branch.
+
+![](https://github.com/rchlkm/good_coding_practices/blob/master/version_control/images/4merge.png)
 
 ### Recap
 
