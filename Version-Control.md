@@ -1,7 +1,26 @@
-# Version Control
+# What is Version Control?
 Every developer should have a version control system in their development tool kit. Version control is a system that keeps track of changes to a set of files so that you can access a previous state at any time. Using version control is like having an insurance that will help you recover if you mess things up or lose files. 
  
 This guide will help you understand why you should use version control and how to set it up. While there are many types of version control systems, this guide will focus on setting up Git, one of the more popular tools.
+
+***
+
+## A bit about Git
+Git is one type of the many version control systems. When using Git, your files will most likely be in one of these three main states:  
+1. **Committed**​: data is safely stored in your local database
+2. **Modified**:​ your files have been updated, but you have yet to commit them to your database
+3. **Staged**:​ you have selected a modified file to be included into your next commit action
+
+A Git project has three main parts:
+1. **Git directory**:​ where Git stores the metadata and database of the project (committed files)
+2. **Working tree**:​ your current working copy of the project files (modified files)
+3. **Staging area**:​ a list of files that will be part of your next commit (staged files)
+
+The following diagram illustrates the three parts of a Git project:
+
+![The working tree of Git](http://www.tigraine.at/wp-content/uploads/2010/09/image6.png)
+
+This section will make more sense when you follow the tutorial .
 
 ***
 
@@ -50,8 +69,7 @@ III. Branching and Merging
 ### I. Making your first commit
 1. Start by opening Terminal and creating a directory called 'git_exercise'. Switch into that directory and create a new git repository by typing:  `git init`
 
-_Note_ - To save files to a Git repo (shorthand for repository), we need to understand that Git works in a two-step process. First, we send files from our working directory to a staging level. Once we have a collection of related files in staging we want to save to the repo, we `commit` those files along with a useful message explaining what was committed. Later if we ever want a file or set of files back from the repository, we can do so using the 'checkout' process. The diagram below summarizes this process:
-![The working tree of Git](http://www.tigraine.at/wp-content/uploads/2010/09/image6.png)
+_Note_ -
 
 2. Within your working directory, create an empty file called textfile.txt: `touch textfile.txt`
 
