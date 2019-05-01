@@ -67,27 +67,27 @@ II. Diffing and Removing Files
 III. Branching and Merging
 
 ### I. Making your first commit
-1. Start by opening Terminal and creating a directory called 'git_exercise'. Switch into that directory and create a new git repository by typing:  `git init`
+1. Start by opening Terminal and creating a directory called 'git_exercise'. Switch into that directory and create a new git repository by typing `$ git init` into the prompt.
 
 _Note_ -
 
-2. Within your working directory, create an empty file called textfile.txt: `touch textfile.txt`
+2. Within your working directory, create an empty file called textfile.txt: `$ touch textfile.txt`.
 
-3. Now check that the file is untracked and needs sent to staging: `git status`
+3. Now check that the file is untracked and needs sent to staging: `$ git status`.
 
-4. Add the file to the staging area: `git add textfile.txt`
+4. Add the file to the staging area: `$ git add textfile.txt`
 
-_Tip_ - Hit thee tab key to autocomplete filenames and directories.
+_Tip_ - Hit the tab key to autocomplete filenames and directories.
 
-_Tip 2_ - `git add .` will stage all new files and changes
+_Tip 2_ - `$ git add .` will stage all new files and changes in your working directory.
 
-5. Type `git status` again and verify that the file is ready to commit.
+5. Type `$ git status` again and verify that the file is ready to commit.
 
-6. Commit the files in staging to the repository: `git commit –m "adding textfile to project"`
+6. Commit the files in staging to the repository: `$ git commit –m "adding textfile to project"`
 
 _Tip_ - add descriptive commit messages using the –m flag! This will help you or your teammates what was accomplished in this particular commit.
 
-7. Confirm the change by running `git status`. Double check the change by running `git log` to see the list of commits.
+7. Confirm the change by running `$ git status`. Double check the change by running `$ git log` to see the list of commits.
 
 Compare your results with the following screenshot of a terminal:
 
@@ -97,42 +97,42 @@ Compare your results with the following screenshot of a terminal:
 
 Now that we know how to set up a basic Git repository and add files to it, we need to know how to remove files and how to compare versions of the same file.
 
-1. Remove the `texfile.txt` by typing: `git rm texfile.txt`. The file should be removed from your working directory.
+1. Remove the `texfile.txt` by typing: `$ git rm texfile.txt`. The file should be removed from your working directory.
 
-2. Uh-oh. We didn't actually want to remove the file. Get the file back by using `checkout`. This will allow us to revert back to previous commit: `git checkout HEAD textfile.txt`
+2. Uh-oh. We didn't actually want to remove the file. Get the file back by using `checkout`. This will allow us to revert back to previous commit: `$ git checkout HEAD textfile.txt`
 
 _Note_ - `HEAD` refers to the most recent commit. You can use the SHA value of any previous commit if you want to go to an older commit.
 
-3. Open `textfile.txt` and add some text to it. Stage and commit the changes/
+3. Open `textfile.txt` and add some text to it. Stage and commit the changes.
 
-4. Use `git diff` to see what has changed: `git diff`.
+4. Compare what has changed: `$ git diff`.
 
 ![](https://github.com/rchlkm/good_coding_practices/blob/master/version_control/images/2diff.png)
 
 ### III. Branching and Merging
-Branches are one of Git's most powerful features that helps you organize simultaneous development. Create new branches when you are experimenting with new ideas, working on various features, and debugging. Let's walkthrough a practice of using Git branches!
+Branches are one of Git's most powerful features that helps you organize simultaneous development. Create new branches when you are experimenting with new ideas, working on various features, and debugging. Let's walk through a practice of using Git branches!
 
-1. List all our current branches using: `git branch`
+1. List all our current branches using: `$ git branch`.
 
 _Note_ - You should only see the `master` branch since we have not yet created any. The current (and only) branch is making with a `*`.
 
-2. Create a new branch called "test": `git branch test`
+2. Create a new branch called "test": `$ git branch test`.
 
-3. Use `git branch` again to see that `test` has been created.
+3. Use `$ git branch` again to see that `test` has been created.
 
-4. Switch to the `test` branch: `git checkout test`
+4. Switch to the `test` branch: `$ git checkout test`.
 
-_Tip_ - Use `checkout -b test` to create a new branch and immediately switch into it.
+_Tip_ - Use `$ git checkout -b test` to create a new branch and immediately switch into it.
 
 5. Add a new file called `textfile2.txt` and add the file to the repository.
 
 ![](https://github.com/rchlkm/good_coding_practices/blob/master/version_control/images/3branch.png)
 
-6. Return to the `master` branch: `git checkout master`. You'll notice that `textfile.txt` has disappeared from your working directory!
+6. Return to the `master` branch: `$ git checkout master`. You'll notice that `textfile.txt` has disappeared from your working directory!
 
 7. Go back to the `test` branch. You'll notice that `textfile.txt` is back in your working directory.
 
-8. Now that you've made all the changes to `textfile.txt`, you're ready to merge your updates to the `master` branch. Checkout to `master` and `merge`: `git merge test`
+8. Now that you've made all the changes to `textfile.txt`, you're ready to merge your updates to the `master` branch. Checkout to `master` and `merge`: `$ git merge test`.
 
 You should now see `textfile.txt` in your working directory because it has been added to the `master` branch.
 
@@ -156,13 +156,13 @@ Through this Introductory Git Tutorial, you have learned how to use the followin
 
 * `git checkout branch_name`
 
-There are obviously much more to Git, but this tutorial helped you learn the basics of Git. For additional help, refer to this [cheat sheet](http://cheat.errtheblog.com/s/git) or other online sites.
+There is much more to Git, but this tutorial covers the basics of Git. For additional help, refer to this [cheat sheet](http://cheat.errtheblog.com/s/git) or other online sites.
 
 ***
 
 ## Final Tips using Version Control
 
-* **Commit as often as possible.** But, make sure that each commit has a single purpose. This will make it easier for you to locate the changes of a particular feature or bug that needs to be fixed. For example, if you fixed two different bugs, you should make two unique commits. This will make it easier for you (and your teammates) to go back to the problematic commits in the future if necessary. 
+* **Commit as often as possible**, but make sure that each commit has a single purpose. This will make it easier for you to locate the changes of a particular feature or bug that needs to be fixed. For example, if you fixed two different bugs, you should make two unique commits. This will make it easier for you (and your teammates) to go back to the problematic commits in the future if necessary. 
 
 * **Write descriptive commit messages!** It really only takes a moment to write a meaningful message. The message should be targeted towards someone who is skimming through the version history to find a specific change. It should easy for a person to understand what changes were made in that commit. 
 
