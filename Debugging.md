@@ -18,6 +18,8 @@ In many programming courses, you will often find that more time is spent debuggi
 
 * **Reasoning over code** is one strategy that can be used to help debug. This involves acting as a program, and manually tracing through the execution of a program.
 
+* An **of-by-one error** is a specific type of bug usually associated with loops or arithmetic. Often times, this error happens if a program performs an operation one too many or one too few times.
+
 # Procedures
 
 ### When trying to debug, here are some general guidelines that can be applied regardless of coding language or situation:
@@ -62,6 +64,8 @@ def isPrime(guess):
        factor += 1
    return True
 ```
+
+Before proceeding with the following steps, try to reason through this code with smaller test cases. Can you find the bug?
 
 We can see from the comments above each function that the programmer knows exactly what they want each function to do.
 
