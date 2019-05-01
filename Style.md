@@ -109,7 +109,7 @@ Many programs you may write will require the use of allocated memory and files. 
 1. Ensure your code runs as expected
 2. Search your code for every file that is opened (search for “open” in ```.c``` files)
 3. Make sure you provide the appropriate file permissions as in read-only files don’t have the flag for write included
-4. For every file that is opened, check that there is a corresponding “close” operation. If not, close the file after the file is no longer used by typing ```C close(file_name)```
+4. For every file that is opened, check that there is a corresponding “close” operation. If not, close the file after the file is no longer used by typing ```close(file_name)```
 5. Ensure your code runs as expected.
 
 ## Other general style guidelines
