@@ -47,11 +47,11 @@ def isPrime(guess):
 
 We can see from the comments above each function that the programmer knows exactly what they want each function to do.
 
-1. It seems that in this case though, every case is wrong for nthPrime. It looks as if the programmer is encountering an off-by-one error, indicating that they are returning prime numbers, just indexed incorrectly. For instance, nthPrime(0), which should return 2, returns only 1.
-1. Knowing what the expected value is and what the actual value should be for nthPrime(0), code tracing can begin.
-1. At the beginning, count = 0 and guess = 1.
-1. When we reach the while loop, we immediately violate the clause because n = 0 is not greater than count = 0.
-1. Thus, nothing in the while loop is executed, and we return our guess, which was 1.
-1. How should this change? If we execute our while loop even one time, we see that guess is incremented to 2, and we increment count to 1. Thus, we want the while loop to iterate one more time. This can be done by changing the loop guard to while (n >= count).
+1. It seems that in this case though, every case is wrong for nthPrime. It looks as if the programmer is encountering an **off-by-one error**, indicating that they are returning prime numbers, just indexed incorrectly. For instance, nthPrime(0), which should return 2, returns only 1.
+1. Knowing what the expected value is and what the actual value should be for nthPrime(0), **code tracing** can begin.
+1. At the beginning, `count = 0` and `guess = 1`.
+1. When we reach the while loop, we immediately violate the clause because `n = 0` is not greater than `count = 0`.
+1. Thus, nothing in the while loop is executed, and we return our guess, which was `1`.
+1. How should this change? If we execute our while loop even one time, we see that guess is incremented to `2`, and we increment count to `1`. Thus, we want the while loop to iterate one more time. This can be done by changing the loop guard to `while (n >= count)`.
 
 At this point, all test cases will pass.
