@@ -48,3 +48,5 @@ V. [Version Control](https://github.com/rchlkm/good_coding_practices/wiki/Versio
 * [Installing Git](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#installing-git)
 
 * [An Exercise Git](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#an-exercise-with-git)
+
+* [Tips using Version Control](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#final-tips-using-version-control)
