@@ -66,6 +66,7 @@ You should strive to make your code as modular as possible. Code modularity redu
 4. If the function is too complicated to explain or performs too many tasks, split up the function into several other functions and document
 
 **NOTE**: do not excessively split up the code. Do what is practical and seems reasonable to you. A good idea is to speak with your peers or more experienced coders on whether certain functions should be split up or redesigned.
+
 5. Now that the functions are simplified and concise, make sure that they do not perform the same task or have nearly identical code. If they do, consolidate these functions and function calls to as few as possible.
 6. Ensure that code works as expected with those changes
 
