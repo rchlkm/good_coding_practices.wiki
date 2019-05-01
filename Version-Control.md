@@ -9,7 +9,7 @@ This guide will help you understand why you should use version control and how t
 Git is one type of the many version control systems. When using Git, your files will most likely be in one of these three main states:  
 1. **Committed**​: data is safely stored in your local database
 2. **Modified**:​ your files have been updated, but you have yet to commit them to your database
-3. **Staged**:​ you have selected a modified file to be included into yohttps://github.com/rchlkm/good_coding_practices/wiki/_newur next commit action
+3. **Staged**:​ you have selected a modified file to be included into your next commit action
 
 A Git project has three main parts:
 1. **Git directory**:​ where Git stores the metadata and database of the project (committed files)
