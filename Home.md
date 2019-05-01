@@ -41,6 +41,10 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 
 **IV. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)**
 
+* [Procedures](https://github.com/rchlkm/good_coding_practices/wiki/Debugging#procedures)
+
+* [Example](https://github.com/rchlkm/good_coding_practices/wiki/Debugging#example)
+
 **V. [Version Control](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control)**
 
 * [What is Version Control?](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#what-is-version-control)
