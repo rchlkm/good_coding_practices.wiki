@@ -7,7 +7,7 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 
 ## Table of Contents
 
-I. [Terminal Basics](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics)
+**I. [Terminal Basics](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics)**
 
 * [Introduction](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics#introduction)
 
@@ -15,7 +15,7 @@ I. [Terminal Basics](https://github.com/rchlkm/good_coding_practices/wiki/Termin
 
 * [Tutorial](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics#tutorial)
 
-II. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)
+**II. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)**
 
 * [Background Information](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#background-information)
 
@@ -26,7 +26,7 @@ II. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documen
 * [Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#comments)
 
 
-III. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
+**III. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)**
 
 * [Consistent Indentation / Whitespace](https://github.com/rchlkm/good_coding_practices/wiki/Style#consistent-indentationwhitespace)
 
@@ -39,9 +39,9 @@ III. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)
 * [Other general style guidelines](https://github.com/rchlkm/good_coding_practices/wiki/Style#other-general-style-guidelines)
 
 
-IV. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)
+**IV. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)**
 
-V. [Version Control](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control)
+**V. [Version Control](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control)**
 
 * [What is Version Control?](https://github.com/rchlkm/good_coding_practices/wiki/Version-Control#what-is-version-control)
 
