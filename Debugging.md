@@ -1,8 +1,26 @@
+# Background Information
+
+Writing a program can be considered as very specific instructions for a computer to execute. If you are not specific enough or mistakenly provide an incorrect instruction, you are potentially inviting **bugs** into your code. **Debugging** is the practice of identifying bugs and fixing them.
+
+In many programming courses, you will often find that more time is spent debugging than is spent writing the code itself. Regardless of the amount of experience one has, programming’s incredibly precise syntax ensures that even experienced programmers will sometimes overlook one edge case or forget a step, leading to bugs. As a result, debugging effectively is an essential skill in both the classroom and the workforce.
+
+# Definitions
+
+### Before discussing debugging, it is important to understand the terminology associated with debugging.
+
+* A **bug** is an unintended, usually negative mistake introduced into a program that causes incorrect or unintentional behavior.
+
+* **Debugging** is the practice of finding and resolving bugs.
+
+* A **test case** is an input or set of inputs into a function that a programmer might use to verify the correctness of a program. For example, if function `add(x, y)` returns `x + y`, then the test case `add(1, 1)` should return `2`.
+
+* An **edge case** is a test case that causes the function to behave incorrectly. As the name suggests, edge cases might happen infrequently, but if they cause the function to exhibit incorrect behavior, the function is still incorrect. For example, if function `add(x, y)` returns `x + y`, and test case `add(-1, 1)` returns `2`, then `add(-1, 1)` is an edge case that should be resolved.
+
+* **Reasoning over code** is one strategy that can be used to help debug. This involves acting as a program, and manually tracing through the execution of a program.
+
 # Procedures
 
-In many programming courses, you will often find that more time is spent finding and fixing bugs in your code than writing the code itself. In fact, programming’s incredibly precise syntax ensures that even experienced programmers will inadvertently overlook one edge case or forget a step, leading to bugs. As a result, debugging effectively is an essential skill in both the classroom and the workforce.
-
-When trying to debug, here are some general guidelines that can be applied regardless of coding language or situation:
+### When trying to debug, here are some general guidelines that can be applied regardless of coding language or situation:
 
 **1. Understand exactly what you want your code to do.** It’s difficult to assign a program as “correct” if you are not totally sure of what correct means in the first place. As a result, make sure you have heuristics in mind. What kinds of input do you want your program to be able to take in? What kind of behavior should your program exhibit?
 
@@ -18,7 +36,7 @@ Repeat steps 2 through 5 until your code passes all of your test cases.
 
 # Example
 
-Here is an example below:
+### Here is an example below:
 
 ```Python
 # This function calculates the nth prime number, with n starting at 0. 
