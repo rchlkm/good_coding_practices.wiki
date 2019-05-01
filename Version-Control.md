@@ -63,7 +63,9 @@ For more options, refer to the [Git website](https://git-scm.com/download/linux)
 The best way to get familiar with how Git works is playing around with it! Here is a tutorial designed for new users to interact with the following essential Git features:
 
 I. Making your first commit
+
 II. Diffing and Removing Files
+
 III. Branching and Merging
 
 ### I. Making your first commit
