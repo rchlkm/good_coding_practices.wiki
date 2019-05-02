@@ -18,7 +18,19 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 **II. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)**
 * [Design Documents](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#design-documents)
 
+* [Background Information](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#background-information)
+
+* [Proposed Solution](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#proposed-solution)
+
+* [Timelines & Milestones](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#timeline--milestones)
+
 * [Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#comments)
+
+* [File Header Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#file-header-comments)
+
+* [Temporary Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#temporary-comments)
+
+* [Common Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#common-comments)
 
 
 **III. [Style](https://github.com/rchlkm/good_coding_practices/wiki/Style)**
