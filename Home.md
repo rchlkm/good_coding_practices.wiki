@@ -39,11 +39,11 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 
 * [Code Modularity](https://github.com/rchlkm/good_coding_practices/wiki/Style#code-modularity)
 
-* [Error checking system calls / exceptions](https://github.com/rchlkm/good_coding_practices/wiki/Style#error-checking-system-calls--exceptions)
+* [Error Checking System Calls / exceptions](https://github.com/rchlkm/good_coding_practices/wiki/Style#error-checking-system-calls--exceptions)
 
-* [Memory management and file handling](https://github.com/rchlkm/good_coding_practices/wiki/Style#resource-handling)
+* [Memory Management and File Handling](https://github.com/rchlkm/good_coding_practices/wiki/Style#resource-handling)
 
-* [Other general style guidelines](https://github.com/rchlkm/good_coding_practices/wiki/Style#other-general-style-guidelines)
+* [Other General Style Guidelines](https://github.com/rchlkm/good_coding_practices/wiki/Style#other-general-style-guidelines)
 
 
 **IV. [Debugging](https://github.com/rchlkm/good_coding_practices/wiki/Debugging)**
