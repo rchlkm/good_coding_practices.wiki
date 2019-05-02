@@ -108,7 +108,7 @@ You do not need to write algorithm description in all situations. Algorithm desc
 ```
 
 
-# Temporary comments
+# Temporary Comments
 Comments during development usually consist of two different kinds: 
 - Planning and reviewing comments.
 - Comments for debugging. 
