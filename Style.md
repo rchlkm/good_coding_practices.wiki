@@ -1,5 +1,3 @@
-### Style
-
 This style section will describe how to make your code “look nice” and usable. Style is not only for whoever else may view your code but is also important when looking back over your code in the future. The core components of style that will be addressed in this section include:
 * Consistent Indentation / Whitespace
 * Code Modularity
@@ -7,7 +5,7 @@ This style section will describe how to make your code “look nice” and usabl
 * Memory management and file handling
 * Other general style guidelines
 
-## Consistent Indentation/Whitespace
+# Consistent Indentation/Whitespace
 Whitespace and indentation is part of every program you are likely to write. For some programming languages, whitespace can dictate the correctness of your program. While for others, your usage of whitespace may not directly impact the running of your code. However, whitespace and indentation are essential when it comes to readability. In addition, improper usage of whitespace may make it hard to discover bugs in less readable code. 
 
 1. Decide on how many spaces (generally either 2 or 4) to use for code indentation and stick with it. Tabs render differently on different systems, which may make code harder to read.
@@ -57,7 +55,7 @@ If using Sublime Text:
 [[https://github.com/rchlkm/good_coding_practices/blob/master/style/images/sublime1.png]]
 
 
-## Code Modularity
+# Code Modularity
 You should strive to make your code as modular as possible. Code modularity reduces repeated code and increases code reusability, making it especially more useable for other users of your code.
 
 1. Ensure code works as expected
@@ -70,7 +68,7 @@ You should strive to make your code as modular as possible. Code modularity redu
 5. Now that the functions are simplified and concise, make sure that they do not perform the same task or have nearly identical code. If they do, consolidate these functions and function calls to as few as possible.
 6. Ensure that code works as expected with those changes
 
-## Error checking system calls / exceptions
+# Error Checking System Calls / Exceptions
 When writing code, it’s important to also consider the failure to certain components of your code. System calls can fail in many different way. Error checking to these components will improve the robustness of your code and ease debugging when something actually goes wrong.
 
 1. Find system calls your program makes (e.g. ```malloc, free, open, close, socket```, etc.).
@@ -80,7 +78,7 @@ When writing code, it’s important to also consider the failure to certain comp
 5. Add the corresponding behavior based on the returned error conditions
 6. Ensure your code works as expected with these changes.
 
-## Resource Handling
+# Resource Handling
 Many programs you may write will require the use of allocated memory and files. These finite resources are different than typical resources used by your program as overuse and/or improper management can lead to slowdowns and crashes.
 
 **Memory Management**
@@ -112,7 +110,7 @@ Many programs you may write will require the use of allocated memory and files. 
 4. For every file that is opened, check that there is a corresponding “close” operation. If not, close the file after the file is no longer used by typing ```close(file_name)```
 5. Ensure your code runs as expected.
 
-## Other general style guidelines
+# Other General Style Guidelines
 There are countless other style guidelines that classes or companies follow. In this section, we provide some of the other most common style practices that should be kept in mind.
 
 1. Remove “dead code” that is, remove any code that is not run when your program runs under normal or exceptional circumstances. This includes print/debugging statements nor should it include commented out code.
