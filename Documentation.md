@@ -185,7 +185,7 @@ Traceback (most recent call last):
 1. If the bug cannot be resolved, write down your debugging process or relevant ideas for future reference.
 
 
-## Common Comments
+# Common Comments
 All the comments beyond the file header comments that are left for readers are common comments. These comments should serve for all kinds of readers, including beginners, code reviewers, or potential code contributors. In most conditions, they describe the code and the algorithm you use. You should follow these steps to write well-organized and expressive comments:
 
 1. Divide your code into several major parts and write comments at the beginning of each part of your code to outline your code’s operating process. 
