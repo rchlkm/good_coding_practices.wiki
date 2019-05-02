@@ -16,12 +16,7 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 * [Tutorial](https://github.com/rchlkm/good_coding_practices/wiki/Terminal-Basics#tutorial)
 
 **II. [Documentation](https://github.com/rchlkm/good_coding_practices/wiki/Documentation)**
-
-* [Background Information](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#background-information)
-
-* [Proposed Solution](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#proposed-solution)
-
-* [Timeline & Milestones](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#timeline--milestones)
+* [Design Documents](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#design-documents)
 
 * [Comments](https://github.com/rchlkm/good_coding_practices/wiki/Documentation#comments)
 
