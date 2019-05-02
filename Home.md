@@ -41,7 +41,7 @@ This is the Wiki page for good coding practices, a document meant to provide gui
 
 * [Error Checking System Calls / exceptions](https://github.com/rchlkm/good_coding_practices/wiki/Style#error-checking-system-calls--exceptions)
 
-* [Memory Management and File Handling](https://github.com/rchlkm/good_coding_practices/wiki/Style#resource-handling)
+* [Resource Handling](https://github.com/rchlkm/good_coding_practices/wiki/Style#resource-handling)
 
 * [Other General Style Guidelines](https://github.com/rchlkm/good_coding_practices/wiki/Style#other-general-style-guidelines)
 
